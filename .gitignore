@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Verilog / HDL Simulation
+*.vvp
+*.vcd
+*.lxt
+*.lxt2
+*.fst
+*.ghw
+simv*
+csrc/
+ucli.key
+xsim.dir/
+*.pb
+*.wdb
+*.jou
+*.log
+*.str
+
+# Vivado (if a local project is created)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+testcase.csv
